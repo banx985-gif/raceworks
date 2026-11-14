@@ -2833,5 +2833,797 @@
   "webp": 66960,
   "png": 381579,
   "original": 381579
+ },
+ "staff_legend_aaron": {
+  "folder": "staff",
+  "recipe": "53c39345d3d2499167c594c36c9aabb73c3c3d6b|507x932|q0.85",
+  "w": 507,
+  "h": 932,
+  "webp": 53644,
+  "png": 494891,
+  "original": 494891
+ },
+ "chibi_01_curly_yellow_jumper_sheet": {
+  "folder": "cast",
+  "recipe": "1f6524bb6b68ee607506a65f70873ae18307e309|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 263562,
+  "png": 1287378,
+  "original": 1287378
+ },
+ "chibi_02_teal_hoodie_sheet": {
+  "folder": "cast",
+  "recipe": "653e7a6d77c2ff671152d3a292b1487f921203bf|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 242768,
+  "png": 1168717,
+  "original": 1168717
+ },
+ "chibi_03_showman_tux_sheet": {
+  "folder": "cast",
+  "recipe": "5498640d8b3d57a34d8754fd89d719658a630a12|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 256872,
+  "png": 1231328,
+  "original": 1231328
+ },
+ "chibi_04_silver_green_suit_sheet": {
+  "folder": "cast",
+  "recipe": "0daaab62a09233fe583c8cb16e0d91365522fb19|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 214472,
+  "png": 1007277,
+  "original": 1007277
+ },
+ "chibi_05_blue_top_sheet": {
+  "folder": "cast",
+  "recipe": "58b8e01d7c1e6a0028788b1964abac254128d360|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 195904,
+  "png": 1097306,
+  "original": 1097306
+ },
+ "chibi_06_red_shirt_sheet": {
+  "folder": "cast",
+  "recipe": "7454246ac33e2a42da392f36b5cbbc159eea3945|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 229182,
+  "png": 1154556,
+  "original": 1154556
+ },
+ "chibi_07_moustache_polo_sheet": {
+  "folder": "cast",
+  "recipe": "04c8339ad0c3ca2a1b455dc64e6f77a57f079ffd|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 271842,
+  "png": 1338317,
+  "original": 1338317
+ },
+ "chibi_08_red_cardigan_sheet": {
+  "folder": "cast",
+  "recipe": "e857085a7d21fe5b36448d210f863e705dc7bccb|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 270148,
+  "png": 1310242,
+  "original": 1310242
+ },
+ "chibi_09_pink_shorts_sheet": {
+  "folder": "cast",
+  "recipe": "1957c25d4473aba37dc90a12ced5f08b5f2f17a8|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 224562,
+  "png": 1173875,
+  "original": 1173875
+ },
+ "chibi_10_topknot_shorts_sheet": {
+  "folder": "cast",
+  "recipe": "42173c3e58a989d88346cbdd23e6f61d36299459|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 229254,
+  "png": 1023570,
+  "original": 1023570
+ },
+ "chibi_11_moustache_shorts_sheet": {
+  "folder": "cast",
+  "recipe": "705a36a32d5197421438e83df0dd2ef379309250|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 213452,
+  "png": 1056476,
+  "original": 1056476
+ },
+ "chibi_12_beach_shirt_sheet": {
+  "folder": "cast",
+  "recipe": "7710ee27aef2e405264ea57b3d76e9c6075591ec|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 289908,
+  "png": 1280256,
+  "original": 1280256
+ },
+ "chibi_13_beard_workwear_sheet": {
+  "folder": "cast",
+  "recipe": "07b129b3c4953c0f362eae06109fb13b97b91bd0|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 218442,
+  "png": 1192602,
+  "original": 1192602
+ },
+ "chibi_14_glasses_vest_sheet": {
+  "folder": "cast",
+  "recipe": "87dad06e302d2f88337c4e3243e356939bb1d0ae|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 203648,
+  "png": 1103947,
+  "original": 1103947
+ },
+ "chibi_15_denim_jacket_sheet": {
+  "folder": "cast",
+  "recipe": "670986f3d268e99cb3a26237347473a9d12f3ada|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 240600,
+  "png": 1210475,
+  "original": 1210475
+ },
+ "chibi_16_curly_coral_tee_sheet": {
+  "folder": "cast",
+  "recipe": "4765aeb13407d4468aafd38a420630450de28ecf|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 282556,
+  "png": 1286465,
+  "original": 1286465
+ },
+ "chibi_17_green_hoodie_sheet": {
+  "folder": "cast",
+  "recipe": "9fed0a6ce7951439a6038255a8767c5e28b43226|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 277432,
+  "png": 1275728,
+  "original": 1275728
+ },
+ "chibi_18_yellow_tee_sheet": {
+  "folder": "cast",
+  "recipe": "f7de63a1c6f056b8de1b3cd1c0e9442db682c6a6|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 239702,
+  "png": 1177748,
+  "original": 1177748
+ },
+ "chibi_19_sporty_red_sheet": {
+  "folder": "cast",
+  "recipe": "b16b05f274ce64d9d3280c04447c343771dceb32|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 269320,
+  "png": 1224670,
+  "original": 1224670
+ },
+ "chibi_20_athlete_blue_sheet": {
+  "folder": "cast",
+  "recipe": "79e090c18999b9cab9944150e902c49754a8994b|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 291278,
+  "png": 1276955,
+  "original": 1276955
+ },
+ "chibi_21_platinum_sporty_sheet": {
+  "folder": "cast",
+  "recipe": "d6260c0d722128abda51c7ec2a26b8c3701776b5|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 273418,
+  "png": 1146558,
+  "original": 1146558
+ },
+ "chibi_22_teal_sports_tee_sheet": {
+  "folder": "cast",
+  "recipe": "137851a19716c1ed5a1b0077aa336f0975db2d1a|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 251942,
+  "png": 1115273,
+  "original": 1115273
+ },
+ "chibi_23_ponytail_purple_sports_sheet": {
+  "folder": "cast",
+  "recipe": "5bf7d20a5577aaabd4b7a67d6bc4d99020c5dd42|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 270688,
+  "png": 1253676,
+  "original": 1253676
+ },
+ "chibi_24_orange_tracksuit_sheet": {
+  "folder": "cast",
+  "recipe": "1820def305616b3c901eb9cbce6ae2fcd67b98a6|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 289914,
+  "png": 1234760,
+  "original": 1234760
+ },
+ "chibi_25_grey_pink_blazer_sheet": {
+  "folder": "cast",
+  "recipe": "357f37c28e6ac916771dc9007924bcdad0c5227c|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 218288,
+  "png": 1126352,
+  "original": 1126352
+ },
+ "chibi_26_grandad_cardigan_sheet": {
+  "folder": "cast",
+  "recipe": "1f16b9090c5cc1735534730eb8ae6e023a015eb3|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 221494,
+  "png": 1158088,
+  "original": 1158088
+ },
+ "chibi_27_bob_green_shirt_sheet": {
+  "folder": "cast",
+  "recipe": "3ab30c582aa836e8f72dd3dd34fb3bd0dce8b6f5|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 244132,
+  "png": 1281016,
+  "original": 1281016
+ },
+ "chibi_28_plum_suit_sheet": {
+  "folder": "cast",
+  "recipe": "d45f49587856cfff2b66103907d89619ec09b45e|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 234032,
+  "png": 1197362,
+  "original": 1197362
+ },
+ "chibi_29_navy_suit_sheet": {
+  "folder": "cast",
+  "recipe": "e3aa6038cbdf99b880a38dc2ab2cb9ef77b3af50|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 231260,
+  "png": 1201899,
+  "original": 1201899
+ },
+ "chibi_30_teal_jumper_sheet": {
+  "folder": "cast",
+  "recipe": "04a3a3ee8ef6779936eb8ae26e5c908fb9133dd4|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 260756,
+  "png": 1314228,
+  "original": 1314228
+ },
+ "god_bolt_sheet": {
+  "folder": "cast",
+  "recipe": "8a8ffdf3845821a79340ed9f2efdae54fc5674ed|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 290288,
+  "png": 1313517,
+  "original": 1313517
+ },
+ "god_jinx_sheet": {
+  "folder": "cast",
+  "recipe": "b15bd9f519c7f735667342af38db2e0bafb5d779|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 381592,
+  "png": 1704908,
+  "original": 1704908
+ },
+ "god_zip_sheet": {
+  "folder": "cast",
+  "recipe": "346fbd73a4ecd7cc348fa47e8aba5adefec22051|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 364748,
+  "png": 1444883,
+  "original": 1444883
+ },
+ "god_kaching_sheet": {
+  "folder": "cast",
+  "recipe": "5030beaa09ff66a321b39efa4c864a0a9a30bd8d|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 324026,
+  "png": 1428859,
+  "original": 1428859
+ },
+ "god_havoc_sheet": {
+  "folder": "cast",
+  "recipe": "0e8769682c163e3b9bd0f42e34ff1c1d35c313db|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 447146,
+  "png": 1732505,
+  "original": 1732505
+ },
+ "chibi_71_aaron_banx_games_founder_sheet": {
+  "folder": "cast",
+  "recipe": "0d530243dc31da277bf6e087fd6c20c6afcc384b|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 337538,
+  "png": 1333209,
+  "original": 1333209
+ },
+ "chibi_70_frost_cat_racing_mascot_sheet": {
+  "folder": "cast",
+  "recipe": "2c0860accabb3e4a078d8a5794d09f81f5239a17|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 336402,
+  "png": 1317885,
+  "original": 1317885
+ },
+ "staff_drv01_sheet": {
+  "folder": "walkers",
+  "recipe": "fbf7fe40c44166621b2afd48f7cf6130f7dfebf4|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 249184,
+  "png": 1148453,
+  "original": 1148453
+ },
+ "staff_drv02_sheet": {
+  "folder": "walkers",
+  "recipe": "25f11f0c916b3066d857e4c716b0041a381ebed9|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 196110,
+  "png": 966412,
+  "original": 966412
+ },
+ "staff_drv03_sheet": {
+  "folder": "walkers",
+  "recipe": "0a050aa14ed057f6456a3ee0e305f74fbdb290be|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 265706,
+  "png": 1158516,
+  "original": 1158516
+ },
+ "staff_drv04_sheet": {
+  "folder": "walkers",
+  "recipe": "e4a49809c0ad17a6680dc269b6b74b88cb15139f|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 194442,
+  "png": 964577,
+  "original": 964577
+ },
+ "staff_drv05_sheet": {
+  "folder": "walkers",
+  "recipe": "cb42ca74a79807ad9aaa15f55d09441f5fc9cafb|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 298558,
+  "png": 1221294,
+  "original": 1221294
+ },
+ "staff_drv06_sheet": {
+  "folder": "walkers",
+  "recipe": "9c5c3fe5cbd19b48965a2afa8cc82130d6ed9189|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 254848,
+  "png": 1156739,
+  "original": 1156739
+ },
+ "staff_drv07_sheet": {
+  "folder": "walkers",
+  "recipe": "e46da364ceddc1af0b04d785facc6cf352ee8bd1|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 260002,
+  "png": 1190680,
+  "original": 1190680
+ },
+ "staff_drv08_sheet": {
+  "folder": "walkers",
+  "recipe": "3b2d6ff76b6dc8316fc2b3e8fe7a7a4795ff084f|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 239808,
+  "png": 1100038,
+  "original": 1100038
+ },
+ "staff_drv09_sheet": {
+  "folder": "walkers",
+  "recipe": "02e3999249ed3b73542de398d508241646591aa6|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 260582,
+  "png": 1151306,
+  "original": 1151306
+ },
+ "staff_drv10_sheet": {
+  "folder": "walkers",
+  "recipe": "942427c31ec6ccaa1cb8f29aec4721d4d5c56bdd|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 232842,
+  "png": 1000514,
+  "original": 1000514
+ },
+ "staff_mec01_sheet": {
+  "folder": "walkers",
+  "recipe": "5e6b9c985bc1d4ffe7bec2cd8efac66abe05de2f|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 247604,
+  "png": 1144388,
+  "original": 1144388
+ },
+ "staff_mec02_sheet": {
+  "folder": "walkers",
+  "recipe": "3074368a9724ab13d4d52c5f6663432556240048|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 287500,
+  "png": 1204581,
+  "original": 1204581
+ },
+ "staff_mec03_sheet": {
+  "folder": "walkers",
+  "recipe": "c764709e5f17253adf60ddd4c32034e8ee5d748a|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 249260,
+  "png": 1143384,
+  "original": 1143384
+ },
+ "staff_mec04_sheet": {
+  "folder": "walkers",
+  "recipe": "8a822ce75afa6035b598128976025972f21b1dbc|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 271668,
+  "png": 1282885,
+  "original": 1282885
+ },
+ "staff_mec05_sheet": {
+  "folder": "walkers",
+  "recipe": "cb471a9da99b494cd679e42fbb1def6e5fb3639e|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 241216,
+  "png": 1084157,
+  "original": 1084157
+ },
+ "staff_mec06_sheet": {
+  "folder": "walkers",
+  "recipe": "2355b28658b22b1350171c22420545a9ddd6052b|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 272604,
+  "png": 1290413,
+  "original": 1290413
+ },
+ "staff_mec07_sheet": {
+  "folder": "walkers",
+  "recipe": "3312905d033b98e6fc2ff85542d6c827cbe6e8cb|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 252216,
+  "png": 1125161,
+  "original": 1125161
+ },
+ "staff_mec08_sheet": {
+  "folder": "walkers",
+  "recipe": "537af35b6bd2e9be155750ac29eddbed2224b5af|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 245364,
+  "png": 1201066,
+  "original": 1201066
+ },
+ "staff_mec09_sheet": {
+  "folder": "walkers",
+  "recipe": "2a52463e980bd837275245a35287452ef04c9d25|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 296476,
+  "png": 1296585,
+  "original": 1296585
+ },
+ "staff_mec10_sheet": {
+  "folder": "walkers",
+  "recipe": "e15baf1d01ef9c4902de58d106f9548e0560ac60|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 256408,
+  "png": 1080130,
+  "original": 1080130
+ },
+ "staff_eng01_sheet": {
+  "folder": "walkers",
+  "recipe": "6887dae4ee6bd6113bfec663adfafc22802b41a3|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 253358,
+  "png": 1156748,
+  "original": 1156748
+ },
+ "staff_eng02_sheet": {
+  "folder": "walkers",
+  "recipe": "5d6e8826c9c4000cc74458582d7d60a19316dcf9|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 236926,
+  "png": 1094645,
+  "original": 1094645
+ },
+ "staff_eng03_sheet": {
+  "folder": "walkers",
+  "recipe": "063de6aa82f7e35cde79045ef5d114204211339d|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 271654,
+  "png": 1286939,
+  "original": 1286939
+ },
+ "staff_eng04_sheet": {
+  "folder": "walkers",
+  "recipe": "79d4d02e8be37636b22726d6c1f74b326da90b7a|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 288558,
+  "png": 1205404,
+  "original": 1205404
+ },
+ "staff_eng05_sheet": {
+  "folder": "walkers",
+  "recipe": "eff4ec2b278f7ab9fa624869eddd9c8019339f7f|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 261124,
+  "png": 1174267,
+  "original": 1174267
+ },
+ "staff_eng06_sheet": {
+  "folder": "walkers",
+  "recipe": "f42cfd25499b4136140e1c797dc4507f0b1e7c3f|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 252146,
+  "png": 1158181,
+  "original": 1158181
+ },
+ "staff_eng07_sheet": {
+  "folder": "walkers",
+  "recipe": "221945f024f91da1b28fd76247f62bf016dc0db7|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 257450,
+  "png": 1124702,
+  "original": 1124702
+ },
+ "staff_eng08_sheet": {
+  "folder": "walkers",
+  "recipe": "cbf2dbc2458cd1fb58fe0b598179a316ae573e13|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 225120,
+  "png": 1158349,
+  "original": 1158349
+ },
+ "staff_eng09_sheet": {
+  "folder": "walkers",
+  "recipe": "1a231b1728e3c365dad9b329989c5acdec050fc5|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 284248,
+  "png": 1257126,
+  "original": 1257126
+ },
+ "staff_eng10_sheet": {
+  "folder": "walkers",
+  "recipe": "372cca069824f9adb52b2fe3c8a285038a23921f|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 259172,
+  "png": 1171606,
+  "original": 1171606
+ },
+ "staff_aer01_sheet": {
+  "folder": "walkers",
+  "recipe": "6893383ab23e9218ad54c09dd27589072a806ff3|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 254712,
+  "png": 1159596,
+  "original": 1159596
+ },
+ "staff_aer02_sheet": {
+  "folder": "walkers",
+  "recipe": "e3f526fbb298c67b1a8a6dd0ef6dfd12ea21da22|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 289464,
+  "png": 1204327,
+  "original": 1204327
+ },
+ "staff_aer03_sheet": {
+  "folder": "walkers",
+  "recipe": "bf612e1ee8ce47ef25515af3dbbe61a6af41cca7|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 274944,
+  "png": 1207158,
+  "original": 1207158
+ },
+ "staff_aer04_sheet": {
+  "folder": "walkers",
+  "recipe": "ff72d46fa47d92795739cff625a0abc2c29fca08|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 274570,
+  "png": 1288867,
+  "original": 1288867
+ },
+ "staff_aer05_sheet": {
+  "folder": "walkers",
+  "recipe": "ac05756ef62117fe7a8f9befab17b6967aef048e|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 271064,
+  "png": 1241184,
+  "original": 1241184
+ },
+ "staff_aer06_sheet": {
+  "folder": "walkers",
+  "recipe": "2534c57f9989fb6254a1790eefce77578ac372f0|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 222796,
+  "png": 1096524,
+  "original": 1096524
+ },
+ "staff_aer07_sheet": {
+  "folder": "walkers",
+  "recipe": "5890c24fb4a7795a05b525703f812033e55ff629|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 241680,
+  "png": 1086559,
+  "original": 1086559
+ },
+ "staff_aer08_sheet": {
+  "folder": "walkers",
+  "recipe": "802d5374b0b2b7962024dc5747cf638425e85d9c|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 244356,
+  "png": 1201968,
+  "original": 1201968
+ },
+ "staff_aer09_sheet": {
+  "folder": "walkers",
+  "recipe": "415734a247b9b7a74e26d154de9530d8310395f3|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 338086,
+  "png": 1318525,
+  "original": 1318525
+ },
+ "staff_aer10_sheet": {
+  "folder": "walkers",
+  "recipe": "799c5127dff7375744355838a04df7efae99bf5b|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 205552,
+  "png": 1031650,
+  "original": 1031650
+ },
+ "staff_str01_sheet": {
+  "folder": "walkers",
+  "recipe": "4ce861134154254f165d73dcc1e573af203f33d0|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 235648,
+  "png": 1083636,
+  "original": 1083636
+ },
+ "staff_str02_sheet": {
+  "folder": "walkers",
+  "recipe": "63ded471cd9138aedc988b1975dbf9ae01201709|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 236010,
+  "png": 1121824,
+  "original": 1121824
+ },
+ "staff_str03_sheet": {
+  "folder": "walkers",
+  "recipe": "051d3999e7dd5fa291111d4e4e54ceb20d564388|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 289240,
+  "png": 1086859,
+  "original": 1086859
+ },
+ "staff_str04_sheet": {
+  "folder": "walkers",
+  "recipe": "e5841fb493476fec81d87b0706732542c64d08b5|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 240516,
+  "png": 982226,
+  "original": 982226
+ },
+ "staff_str05_sheet": {
+  "folder": "walkers",
+  "recipe": "deadb1c9d07297bd5b00488e097f2553c12ede29|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 248522,
+  "png": 1147195,
+  "original": 1147195
+ },
+ "staff_str06_sheet": {
+  "folder": "walkers",
+  "recipe": "0c1af18e99af10eaeab5920bfbf065e112c597bc|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 261880,
+  "png": 1174641,
+  "original": 1174641
+ },
+ "staff_str07_sheet": {
+  "folder": "walkers",
+  "recipe": "4c097011abd76a376707a6c3943137d4cfa2b817|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 193124,
+  "png": 1008770,
+  "original": 1008770
+ },
+ "staff_str08_sheet": {
+  "folder": "walkers",
+  "recipe": "ece506576ef548c1acb9dd90b0c9878bb5835288|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 243034,
+  "png": 1155191,
+  "original": 1155191
+ },
+ "staff_str09_sheet": {
+  "folder": "walkers",
+  "recipe": "e9d3d8725e36aa1eb9c69b39f30a4366c0750cf0|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 288440,
+  "png": 1221788,
+  "original": 1221788
+ },
+ "staff_str10_sheet": {
+  "folder": "walkers",
+  "recipe": "8ec33dc76f355931df315abf11b4c5b95fc9b8f7|2048x2048|q0.85",
+  "w": 2048,
+  "h": 2048,
+  "webp": 254306,
+  "png": 1227919,
+  "original": 1227919
  }
 }
