@@ -2431,12 +2431,12 @@
  },
  "race_brand_03": {
   "folder": "brand",
-  "recipe": "3cf188951152d21937a2b58f61993b4eb6488aac|423x351|q0.85",
-  "w": 423,
-  "h": 351,
-  "webp": 22144,
-  "png": 220171,
-  "original": 252713
+  "recipe": "4edf0db6f005d3bc48fb50bc9b1d4179ed94142f|1536x1024|q0.85",
+  "w": 1536,
+  "h": 1024,
+  "webp": 132078,
+  "png": 1147549,
+  "original": 1459618
  },
  "race_brand_06": {
   "folder": "brand",
@@ -2824,15 +2824,6 @@
   "webp": 91072,
   "png": 440401,
   "original": 440401
- },
- "race_prop_10": {
-  "folder": "props",
-  "recipe": "97f9cb8127baab461d0adf89bf4525ac02f1552b|402x557|q0.85",
-  "w": 402,
-  "h": 557,
-  "webp": 66960,
-  "png": 381579,
-  "original": 381579
  },
  "staff_legend_aaron": {
   "folder": "staff",
@@ -3625,5 +3616,527 @@
   "webp": 254306,
   "png": 1227919,
   "original": 1227919
+ },
+ "item_01": {
+  "folder": "items",
+  "recipe": "e724e8b4c01ab4ff8ffb2142ccaf77f44e23b5e3|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 46528,
+  "png": 261406,
+  "original": 261406
+ },
+ "item_02": {
+  "folder": "items",
+  "recipe": "be06bfaf7bb6de1f59e72047a446af8d82bf7274|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 48134,
+  "png": 292088,
+  "original": 292088
+ },
+ "item_03": {
+  "folder": "items",
+  "recipe": "26d69408185be4ec15eecec83406972397c0213f|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 56092,
+  "png": 276629,
+  "original": 276629
+ },
+ "item_04": {
+  "folder": "items",
+  "recipe": "72fb2d3447eb017996568a02ac847d4135f11d59|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 50682,
+  "png": 288308,
+  "original": 288308
+ },
+ "item_05": {
+  "folder": "items",
+  "recipe": "28d79eda6c98e40da810280d68e7a292af6fe1ad|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 26668,
+  "png": 145146,
+  "original": 234264
+ },
+ "item_06": {
+  "folder": "items",
+  "recipe": "8c11c7c5adc3a3b0f8e883d268d1f2b2ebb01d02|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 38770,
+  "png": 241553,
+  "original": 264142
+ },
+ "item_07": {
+  "folder": "items",
+  "recipe": "3d91f6d6bed9f2b67621e63669e5fdc8dc2fea1f|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 43148,
+  "png": 306162,
+  "original": 306162
+ },
+ "item_08": {
+  "folder": "items",
+  "recipe": "06f0a20d10acb3919dd6cab0868a59da616efebf|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 29900,
+  "png": 196878,
+  "original": 238618
+ },
+ "item_09": {
+  "folder": "items",
+  "recipe": "5d3ca90bab10291ef2971b453b786d6a5d77a5ff|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 36734,
+  "png": 206812,
+  "original": 206812
+ },
+ "item_10": {
+  "folder": "items",
+  "recipe": "f69a06dfdc7aaef692d95c603a4b37aef8c42814|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 37150,
+  "png": 253481,
+  "original": 253481
+ },
+ "item_11": {
+  "folder": "items",
+  "recipe": "c35e12a23e8e706d6a169d40dae71c7ff2a33346|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 44472,
+  "png": 227143,
+  "original": 227143
+ },
+ "item_12": {
+  "folder": "items",
+  "recipe": "956698862186d3c2604ce805d6a912fca13f257c|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 42334,
+  "png": 234952,
+  "original": 234952
+ },
+ "item_13": {
+  "folder": "items",
+  "recipe": "d29940ec496cd64f0b2ef754a580714537f4af95|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 32724,
+  "png": 176442,
+  "original": 176442
+ },
+ "item_14": {
+  "folder": "items",
+  "recipe": "b0bf31d551f1e811807c3d266751f7d89613982d|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 58978,
+  "png": 252277,
+  "original": 252277
+ },
+ "item_15": {
+  "folder": "items",
+  "recipe": "759d60111bb2fa40b6857447d6ea3ad5dd04557f|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 38846,
+  "png": 200440,
+  "original": 200440
+ },
+ "item_16": {
+  "folder": "items",
+  "recipe": "1aa7097d331274381a9b2f440876830ce3ec4985|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 42544,
+  "png": 220322,
+  "original": 220322
+ },
+ "item_17": {
+  "folder": "items",
+  "recipe": "b390c40f584fc5facd01c7f7d2e0dd817dc64d5d|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 49434,
+  "png": 257306,
+  "original": 257306
+ },
+ "item_18": {
+  "folder": "items",
+  "recipe": "82c06149a8f2389339145123222bcbc08c354fba|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 47224,
+  "png": 252144,
+  "original": 252144
+ },
+ "item_19": {
+  "folder": "items",
+  "recipe": "4f47ac6d12c66d3bfa217e9dffc2e65ae6e54685|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 52038,
+  "png": 263521,
+  "original": 263521
+ },
+ "item_20": {
+  "folder": "items",
+  "recipe": "0c8be805d202d808163e685d6c0a6e40e134f1f3|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 49822,
+  "png": 250814,
+  "original": 250814
+ },
+ "item_21": {
+  "folder": "items",
+  "recipe": "aaa5ddcae21b48ef65cdf3ec434032b8b365e152|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 53616,
+  "png": 305940,
+  "original": 316641
+ },
+ "item_22": {
+  "folder": "items",
+  "recipe": "be434adb5f13b33e462cfc0f8cfe648b4c104f9a|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 58446,
+  "png": 290688,
+  "original": 290688
+ },
+ "item_23": {
+  "folder": "items",
+  "recipe": "52d6d674214013e6806f098722115469f185cbce|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 40508,
+  "png": 228213,
+  "original": 228213
+ },
+ "item_24": {
+  "folder": "items",
+  "recipe": "bb21660761c7b44938781f56f7d6e8790a892999|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 47940,
+  "png": 272570,
+  "original": 272570
+ },
+ "item_25": {
+  "folder": "items",
+  "recipe": "7fa69ba0d88077f822bb5b0bd73764cce52a1453|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 43342,
+  "png": 293476,
+  "original": 293476
+ },
+ "track_t01_topdown": {
+  "folder": "tracks",
+  "recipe": "f414991c62c2326374acbfc46eab37771808e02f|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 553516,
+  "png": 3892670,
+  "original": 3892670
+ },
+ "track_t02_topdown": {
+  "folder": "tracks",
+  "recipe": "c7304a19f197663b4170554f7bc58bf1205bef1a|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 428724,
+  "png": 3350351,
+  "original": 3350351
+ },
+ "track_t03_topdown": {
+  "folder": "tracks",
+  "recipe": "781c601b2da43865e29fb41f10afb15c5b648fb8|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 647076,
+  "png": 4196613,
+  "original": 4196613
+ },
+ "track_t04_topdown": {
+  "folder": "tracks",
+  "recipe": "65210faabe6ed07072809300ba404ef373de6962|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 288246,
+  "png": 2931515,
+  "original": 2931515
+ },
+ "track_t05_topdown": {
+  "folder": "tracks",
+  "recipe": "e5b9685561f8646aa88e16ef2a53372fa270e4d2|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 532336,
+  "png": 3660501,
+  "original": 3660501
+ },
+ "track_t06_topdown": {
+  "folder": "tracks",
+  "recipe": "da50b1f885f00a573e507b6c7c260b2962abfb84|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 440004,
+  "png": 3352768,
+  "original": 3352768
+ },
+ "track_t07_topdown": {
+  "folder": "tracks",
+  "recipe": "4f0ff8b9ebbfa20108924955fc86184798266331|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 439170,
+  "png": 3443154,
+  "original": 3443154
+ },
+ "track_t08_topdown": {
+  "folder": "tracks",
+  "recipe": "d13a10f5d5c93bb5e35702fce900b1f27ee2ac24|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 321290,
+  "png": 3075314,
+  "original": 3075314
+ },
+ "track_t09_topdown": {
+  "folder": "tracks",
+  "recipe": "7d13d262ecbd17fefe50329517e1e48f6d23e842|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 482472,
+  "png": 3659777,
+  "original": 3659777
+ },
+ "track_t10_topdown": {
+  "folder": "tracks",
+  "recipe": "054843b31a185b90af5e508005d52df203b39b64|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 362924,
+  "png": 3168732,
+  "original": 3168732
+ },
+ "track_t11_topdown": {
+  "folder": "tracks",
+  "recipe": "18e682767954feda371099786779a374674c2dc9|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 445902,
+  "png": 3524729,
+  "original": 3524729
+ },
+ "track_t12_topdown": {
+  "folder": "tracks",
+  "recipe": "f3e751d3adea00358aabeb3f49fdaa02afeba901|1080x1920|q0.85",
+  "w": 1080,
+  "h": 1920,
+  "webp": 244518,
+  "png": 3041719,
+  "original": 3041719
+ },
+ "race_ui_menu": {
+  "folder": "ui",
+  "recipe": "d072f4a9c2283fe8e105679e268301b5c819f83b|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 20512,
+  "png": 108290,
+  "original": 108290
+ },
+ "race_ui_remove_ads": {
+  "folder": "ui",
+  "recipe": "4ab2e482c0a191d2966b1a5c9a1da0e54eabd74e|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 33558,
+  "png": 224178,
+  "original": 224178
+ },
+ "race_badge_pantheon": {
+  "folder": "badges",
+  "recipe": "11ad41ff53f66013b042d8467c8ced4365412508|512x512|q0.85",
+  "w": 512,
+  "h": 512,
+  "webp": 57848,
+  "png": 301571,
+  "original": 301571
+ },
+ "raceworks_bg_title": {
+  "folder": "brand",
+  "recipe": "cdc3908eed79754ca3ab9020613e61f43bc0f0f8|2400x2400|q0.85",
+  "w": 2400,
+  "h": 2400,
+  "webp": 236216,
+  "png": 4236621,
+  "original": 4236621
+ },
+ "raceworks_bg_world": {
+  "folder": "brand",
+  "recipe": "80614558f05b8a158f2c1aef9727ccc559056949|3000x2000|q0.85",
+  "w": 3000,
+  "h": 2000,
+  "webp": 216936,
+  "png": 4309974,
+  "original": 4309974
+ },
+ "facility_rest": {
+  "folder": "facilities",
+  "recipe": "b63ed0f0808338dead033ff57e9e2ad95e29a5c5|400x480|q0.85",
+  "w": 400,
+  "h": 480,
+  "webp": 53842,
+  "png": 297577,
+  "original": 297577
+ },
+ "race_trophy_shelf": {
+  "folder": "ui",
+  "recipe": "ad60e2a4206c293d821671998058b197a7890461|2048x256|q0.85",
+  "w": 2048,
+  "h": 256,
+  "webp": 33404,
+  "png": 246947,
+  "original": 246947
+ },
+ "garage_floor_a": {
+  "folder": "garage",
+  "recipe": "d1422a8933c459418c77f38ae84da0e37a8a0a68|1024x1024|q0.85",
+  "w": 1024,
+  "h": 1024,
+  "webp": 13398,
+  "png": 630638,
+  "original": 630638
+ },
+ "garage_floor_b": {
+  "folder": "garage",
+  "recipe": "1bc6feee1eb7021e21a49c9003775b5804acabc1|1024x1024|q0.85",
+  "w": 1024,
+  "h": 1024,
+  "webp": 10658,
+  "png": 561191,
+  "original": 561191
+ },
+ "garage_wall": {
+  "folder": "garage",
+  "recipe": "7687c5db7ac75b136d6e06208c9b624bd8d8733f|1024x512|q0.85",
+  "w": 1024,
+  "h": 512,
+  "webp": 7632,
+  "png": 557346,
+  "original": 600955
+ },
+ "garage_door": {
+  "folder": "garage",
+  "recipe": "26bc9424b1548cc69eb3c970b5c422f7051c20e6|512x1024|q0.85",
+  "w": 512,
+  "h": 1024,
+  "webp": 25368,
+  "png": 334708,
+  "original": 334708
+ },
+ "garage_floor_locked": {
+  "folder": "garage",
+  "recipe": "837fb98c2151f47aa958dd940f3c4ae7b9a50eff|1024x1024|q0.85",
+  "w": 1024,
+  "h": 1024,
+  "webp": 35022,
+  "png": 826852,
+  "original": 826852
+ },
+ "ghost_floor": {
+  "folder": "garage",
+  "recipe": "8958c7d223aa793a489d965a24ff4fe12c9ebbe4|1024x1024|q0.85",
+  "w": 1024,
+  "h": 1024,
+  "webp": 17298,
+  "png": 662905,
+  "original": 662905
+ },
+ "ghost_wall": {
+  "folder": "garage",
+  "recipe": "2912e30436914c7dda8bf937ce9dae819426db80|1024x512|q0.85",
+  "w": 1024,
+  "h": 512,
+  "webp": 35968,
+  "png": 805155,
+  "original": 1566358
+ },
+ "ui_tut_finger": {
+  "folder": "studio",
+  "recipe": "2ed451823ff6af1f1866226bfeaab0a13fec1c23|384x384|q0.85",
+  "w": 384,
+  "h": 384,
+  "webp": 15820,
+  "png": 97911,
+  "original": 150547
+ },
+ "drill_asphalt": {
+  "folder": "tracks",
+  "recipe": "2cde38a38cbe941088f08df31a8bfb5c44e935f0|768x768|q0.85",
+  "w": 768,
+  "h": 768,
+  "webp": 64762,
+  "png": 1171689,
+  "original": 1221504
+ },
+ "drill_asphalt_wet": {
+  "folder": "tracks",
+  "recipe": "83ff38dc61a5b6f5c34ea9ae8750c11bf8cf1314|768x768|q0.85",
+  "w": 768,
+  "h": 768,
+  "webp": 77150,
+  "png": 1266110,
+  "original": 1355100
+ },
+ "drill_kerb": {
+  "folder": "tracks",
+  "recipe": "0d69d5e06df3010a5eda199484ad2549bc98ab07|768x768|q0.85",
+  "w": 768,
+  "h": 768,
+  "webp": 33864,
+  "png": 306324,
+  "original": 362282
+ },
+ "drill_runoff": {
+  "folder": "tracks",
+  "recipe": "f2b846af6177c7ee0b21f6dc6a2ae6d5fd154fc4|768x768|q0.85",
+  "w": 768,
+  "h": 768,
+  "webp": 78126,
+  "png": 1225295,
+  "original": 1283418
+ },
+ "drill_gate": {
+  "folder": "tracks",
+  "recipe": "13e682c19be59121adc7d1e677996ab07068bc2e|768x768|q0.85",
+  "w": 768,
+  "h": 768,
+  "webp": 33440,
+  "png": 260753,
+  "original": 301094
+ },
+ "drill_finish": {
+  "folder": "tracks",
+  "recipe": "8eef676b0b813eff712ff568efdc6fb8ab02cbf0|768x768|q0.85",
+  "w": 768,
+  "h": 768,
+  "webp": 33314,
+  "png": 356233,
+  "original": 396485
  }
 }
